@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import type { Locale } from "@/lib/i18n/config";
 import { locales } from "@/lib/i18n/config";
 import { localePath } from "@/lib/i18n/paths";
-
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:2580";
+import { getSiteUrl } from "@/lib/site-url";
+import { getInstagramUrl, getTelegramUrl, profile } from "@/content/profile";
 
 type BuildMetadataInput = {
   locale: Locale;
@@ -16,6 +16,10 @@ type BuildMetadataInput = {
   };
 };
 
+export function serializeJsonLd(data: unknown): string {
+  return JSON.stringify(data).replace(/</g, "\\u003c");
+}
+
 export function buildPageMetadata({
   locale,
   title,
@@ -23,6 +27,7 @@ export function buildPageMetadata({
   path = "",
   image,
 }: BuildMetadataInput): Metadata {
+  const siteUrl = getSiteUrl();
   const canonicalPath = localePath(locale, path);
   const languages = Object.fromEntries(
     locales.map((item) => [item, localePath(item, path)]),
@@ -64,17 +69,22 @@ export function buildPageMetadata({
 }
 
 export function personJsonLd(locale: Locale) {
+  const siteUrl = getSiteUrl();
   const name =
-    locale === "fa" ? "مهرآفرین کلاهدوزان" : "Mehrafarin Kolahdoozan";
+    locale === "fa" ? profile.name.fa : profile.name.en;
   const jobTitle =
-    locale === "fa" ? "روان‌درمانگر" : "Psychotherapist";
+    locale === "fa" ? profile.title.fa : profile.title.en;
 
   return {
     "@context": "https://schema.org",
     "@type": "Person",
     name,
+    alternateName: locale === "fa" ? profile.name.en : profile.name.fa,
     jobTitle,
-    identifier: "22018",
+    identifier: profile.licenseNumber,
     url: `${siteUrl}/${locale}`,
+    email: profile.email,
+    knowsLanguage: "fa",
+    sameAs: [getInstagramUrl(), getTelegramUrl()],
   };
 }

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isLocale, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
-import { buildPageMetadata } from "@/lib/metadata/seo";
+import { buildPageMetadata, personJsonLd, serializeJsonLd } from "@/lib/metadata/seo";
 import { AboutPageView } from "@/components/sections/AboutPageView";
 
 type PageProps = {
@@ -28,5 +28,15 @@ export default async function AboutPage({ params }: PageProps) {
   const locale = localeParam as Locale;
   const dictionary = await getDictionary(locale);
 
-  return <AboutPageView locale={locale} content={dictionary.pages.about} />;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: serializeJsonLd(personJsonLd(locale)),
+        }}
+      />
+      <AboutPageView locale={locale} content={dictionary.pages.about} />
+    </>
+  );
 }

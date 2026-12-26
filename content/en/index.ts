@@ -31,105 +31,105 @@ const en: Dictionary = {
   },
   home: {
     meta: {
-      title: "Mehrafarin Kolahdoozan | Psychotherapist",
+      title: "Mehrafarin Kolahdoozan | Online psychotherapy in Persian",
       description:
-        "Mehrafarin Kolahdoozan — clinical psychologist and psychotherapist with an analytical orientation. Online psychotherapy in Persian for adults and couples.",
+        "Individual psychotherapy with an analytical orientation, online and in Persian. Sessions are held for adults and couples in Iran and abroad.",
     },
     hero: {
       eyebrow: "Clinical Psychologist",
       name: "Mehrafarin Kolahdoozan",
-      role: "Psychotherapist with an analytical orientation",
-      lead: "A calm, professional space for thoughtful conversation, deeper understanding of inner experience, and careful psychotherapeutic work online in Persian.",
-      primaryCta: "Get in touch",
+      role: "Individual psychotherapy with an analytical orientation",
+      lead: "Sessions are held online and in Persian. Adults and couples in Iran or abroad can begin by writing a first message.",
+      primaryCta: "Write to begin",
       secondaryCta: "Learn more",
       imageAlt: "Professional portrait of Mehrafarin Kolahdoozan",
     },
     intro: {
       eyebrow: "Introduction",
-      title: "Professional work focused on understanding, not haste",
-      body: "Analytical psychotherapy offers room to slow down, be heard, and approach the patterns that shape how we relate to ourselves and others. Sessions are online and conducted in Persian.",
+      title: "What the sessions attend to",
+      body: "The sessions are a regular conversation about a person’s own experience. Attention stays with understanding life, relationships, and feelings, and the work follows an analytical orientation. The conversation is given time, and it is not reduced to ready-made advice.",
       points: [
         "Clinical psychologist",
         "Psychotherapist with an analytical orientation",
         "Psychology Organization License: 22018",
-        "Adults and couples · Online · Persian",
+        "Adults and couples",
+        "Online · Persian · in Iran and abroad",
       ],
     },
     services: {
-      eyebrow: "Areas of work",
-      title: "Services and forms of support",
-      lead: "Professional support offered within a clear, simple framework.",
+      eyebrow: "Services",
+      title: "Services",
+      lead: "",
       items: [
         {
           icon: "individual",
           title: "Individual psychotherapy",
           description:
-            "Regular sessions focused on emotional experience, relationships, and patterns that repeat in everyday life.",
+            "Regular sessions for speaking about, and understanding, a person’s own experience, from daily life to relationships and feelings.",
         },
         {
           icon: "analytical",
           title: "Analytical psychotherapy",
           description:
-            "Closer attention to meaning, inner history, and what emerges in the therapeutic relationship, within an analytical orientation.",
+            "Closer attention to the meaning of experience, inner history, and what appears again in relationship or conversation.",
         },
         {
           icon: "consultation",
           title: "Psychological consultation",
           description:
-            "A professional conversation to clarify the present situation, needs, and a suitable next step.",
+            "A conversation for clarifying the present situation when it is not yet clear where the work should begin.",
         },
         {
           icon: "online",
           title: "Online sessions",
-          description: "Sessions take place online.",
+          description:
+            "Sessions are held remotely. Persian speakers in Iran and abroad arrange them this way.",
         },
       ],
-      cta: "View services",
+      cta: "More about services",
     },
     approach: {
       eyebrow: "Approach",
-      title: "Analytical work — precise, calm, and human",
-      body: "An analytical orientation focuses on inner experience, relationships, and the meaning of what repeats—with reference to psychoanalytic, psychodynamic, and Lacanian traditions.",
+      title: "Analytical orientation",
+      body: "In analytical work, conversation stays with understanding experience, relationship, and repeating patterns. This orientation is close to psychoanalytic, psychodynamic, and Lacanian traditions.",
       note: "",
     },
     about: {
       eyebrow: "About",
       title: "Mehrafarin Kolahdoozan",
-      body: "Clinical psychologist and psychotherapist with an analytical orientation. She works online with adults and couples; sessions are in Persian.",
+      body: "Clinical psychologist and psychotherapist with an analytical orientation. Psychology Organization License: 22018. The About page sets out the orientation, who the sessions are for, and the session format.",
       credentials: [
         "Clinical psychologist",
         "Psychotherapist with an analytical orientation",
         "Psychology Organization License: 22018",
       ],
-      cta: "Continue reading",
+      cta: "View the About page",
       imageAlt: "Portrait of Mehrafarin Kolahdoozan",
     },
     process: {
       eyebrow: "Process",
-      title: "How the work begins",
-      lead: "Starting can be simple.",
+      title: "From a first message to regular sessions",
+      lead: "First contact begins with a short message. After that, a first conversation takes place.",
       steps: [
         {
-          title: "Initial contact",
-          description:
-            "Write by email or Telegram. A short first message is enough.",
+          title: "First message",
+          description: "Write by email or Telegram. A name and a few lines are enough.",
         },
         {
           title: "First conversation",
-          description:
-            "A chance to talk about where you are now and whether continuing feels like a good fit.",
+          description: "This conversation reviews the present situation and whether continuing is suitable.",
         },
         {
-          title: "Ongoing online sessions",
+          title: "Regular sessions",
           description:
-            "If you decide to continue, work proceeds online. A typical session lasts about 45 minutes, in Persian.",
+            "If continuing is suitable, online sessions begin. A session usually lasts about 45 minutes.",
         },
       ],
       cta: "Process details",
     },
     contactCta: {
-      title: "If you would like to begin a conversation",
-      body: "You can reach out by email or Telegram. Details are on the contact page.",
+      title: "First contact",
+      body: "Write by email or Telegram. A name and a few lines are enough to begin.",
       cta: "Go to contact",
     },
   },
@@ -138,115 +138,119 @@ const en: Dictionary = {
       meta: {
         title: "About | Mehrafarin Kolahdoozan",
         description:
-          "Mehrafarin Kolahdoozan — clinical psychologist and psychotherapist with an analytical orientation. Online sessions in Persian for adults and couples.",
+          "Mehrafarin Kolahdoozan, clinical psychologist and psychotherapist with an analytical orientation. Online sessions in Persian for adults and couples, in Iran and abroad.",
       },
       title: "About",
       intro:
-        "Mehrafarin Kolahdoozan is a clinical psychologist and psychotherapist with an analytical orientation. She holds Psychology Organization License 22018.",
+        "Mehrafarin Kolahdoozan is a clinical psychologist and psychotherapist with an analytical orientation. Psychology Organization License: 22018.",
       orientation: {
-        title: "Professional orientation",
+        title: "How the sessions proceed",
         paragraphs: [
-          "Her work is grounded in an analytical orientation, with reference to psychoanalytic, psychodynamic, and Lacanian traditions.",
-          "Sessions are calm and careful, with attention to inner experience, relationships, and what tends to repeat in conversation.",
+          "The sessions follow an analytical orientation, with reference to psychoanalytic, psychodynamic, and Lacanian traditions.",
+          "Conversation stays with inner experience, relationships, and matters that repeat in life or in the session itself. Time is given to listening and understanding, so what is said is not rushed to a close.",
         ],
       },
       clients: {
-        title: "Who she works with",
-        body: "She works with adults and couples.",
+        title: "Who the sessions are for",
+        body: "Sessions are for adults and couples, whether they live in Iran or abroad.",
       },
       format: {
-        title: "Format and language of sessions",
-        body: "Sessions are online and conducted in Persian (Farsi).",
+        title: "Format and language",
+        body: "Sessions are online only, and they are conducted in Persian. Living in Iran or abroad does not change that frame. This English page is for information; therapy itself is in Persian.",
       },
       cta: {
         template:
-          "See {{services}} for what is offered, {{process}} for how work typically begins, or {{contact}} to get in touch.",
+          "See {{services}}, read how work begins on {{process}}, or write via {{contact}}.",
         labels: {
-          services: "Services",
-          process: "Process",
-          contact: "Contact",
+          services: "the Services page",
+          process: "the Process page",
+          contact: "the Contact page",
         },
       },
       imageAlt: "Portrait of Mehrafarin Kolahdoozan",
     },
     services: {
       meta: {
-        title: "Services | Mehrafarin Kolahdoozan",
+        title: "Services | Online psychotherapy in Persian",
         description:
-          "Individual and analytical psychotherapy, psychological consultation, and online sessions with Mehrafarin Kolahdoozan — in Persian, for adults and couples.",
+          "Individual and analytical psychotherapy, psychological consultation, and online sessions in Persian, for adults and couples in Iran and abroad.",
       },
       title: "Services",
-      intro: "Mehrafarin Kolahdoozan offers the following forms of professional support.",
+      intro:
+        "The main work is individual psychotherapy and psychological consultation. Sessions follow an analytical orientation and are held online, in Persian.",
       listTitle: "Services",
       items: [
         {
           icon: "individual",
           title: "Individual psychotherapy",
           description:
-            "Regular sessions focused on emotional experience, relationships, and patterns that repeat in everyday life.",
+            "Regular sessions for someone who wants to speak about life, relationships, and feelings, and understand them more carefully. The conversation stays with the person’s own experience, and time is given to that work.",
         },
         {
           icon: "analytical",
           title: "Analytical psychotherapy",
           description:
-            "Closer attention to meaning, inner history, and what emerges in the therapeutic relationship, within an analytical orientation and psychoanalytic, psychodynamic, and Lacanian traditions.",
+            "These sessions give more attention to the meaning of experience, inner history, and what becomes clear in conversation. The frame is an analytical orientation, with reference to psychoanalytic, psychodynamic, and Lacanian traditions.",
         },
         {
           icon: "consultation",
           title: "Psychological consultation",
           description:
-            "A professional conversation to clarify the present situation, needs, and a suitable next step.",
+            "A more focused conversation to clarify the present situation. If it is not yet clear what kind of support is needed, this conversation can help an initial picture take shape and make the next step clearer.",
         },
         {
           icon: "online",
           title: "Online sessions",
-          description: "Sessions take place online.",
+          description:
+            "Sessions are held remotely. Persian speakers in Iran and abroad can arrange them without an in-person visit.",
         },
       ],
       audience: {
         title: "Who it is for",
-        body: "Services are for adults and couples.",
+        body: "Services are for adults and couples, whether they live in Iran or abroad.",
       },
       language: {
-        title: "Language",
-        body: "Sessions are conducted in Persian (Farsi).",
+        title: "Language of sessions",
+        body: "Sessions are conducted in Persian (Farsi). The English pages are for information only. Therapy is not offered in English.",
       },
       cta: {
         template:
-          "See {{process}} for how work typically begins, or {{contact}} to write. Learn more about Mehrafarin on the {{about}}.",
+          "To see how work begins, visit {{process}}. To write, go to {{contact}}. More background is on {{about}}.",
         labels: {
-          process: "Process",
-          contact: "Contact",
-          about: "About page",
+          process: "the Process page",
+          contact: "the Contact page",
+          about: "the About page",
         },
       },
     },
     process: {
       meta: {
-        title: "Process | Mehrafarin Kolahdoozan",
+        title: "Process | Starting online psychotherapy in Persian",
         description:
-          "How online psychotherapy with Mehrafarin Kolahdoozan typically begins — from first contact to ongoing sessions in Persian.",
+          "How online psychotherapy in Persian begins, from the first message to regular sessions, for clients in Iran and abroad.",
       },
       title: "Process",
-      intro: "Starting can be simple. The usual path looks like this.",
+      intro:
+        "A short message is enough to begin. After that, a first conversation takes place and, if continuing is suitable, regular online sessions start.",
       steps: [
         {
-          title: "Initial contact",
+          title: "First message",
           paragraphs: [
             "Write by email or Telegram. Channel details are on the Contact page.",
-            "A first message only needs your name, a preferred way to reply, and a few lines about why you are writing. A detailed clinical history is not required.",
+            "A first message only needs your name, a preferred way to reply, and a few lines about why you are writing. A detailed account is not needed in that first note.",
           ],
         },
         {
           title: "First conversation",
           paragraphs: [
-            "The first conversation is a chance to talk about where you are now and whether continuing feels like a good fit.",
+            "The first conversation is for understanding the present situation. It also helps make clearer whether continuing is suitable.",
           ],
         },
         {
-          title: "Ongoing online sessions",
+          title: "Regular sessions",
           paragraphs: [
-            "If you decide to continue, work proceeds in regular online sessions. A typical session lasts about 45 minutes. Therapy is conducted in Persian (Farsi).",
+            "If continuing is suitable, regular online sessions begin. A session usually lasts about 45 minutes, and therapy is conducted in Persian (Farsi).",
+            "For people in Iran and people living abroad, the format is the same: online and in Persian.",
           ],
         },
       ],
@@ -266,10 +270,11 @@ const en: Dictionary = {
       meta: {
         title: "Contact | Mehrafarin Kolahdoozan",
         description:
-          "Contact Mehrafarin Kolahdoozan by email or Telegram. Online psychotherapy sessions are conducted in Persian.",
+          "Contact by email or Telegram to arrange online psychotherapy in Persian, for clients in Iran and abroad.",
       },
       title: "Contact",
-      intro: "You can reach Mehrafarin by email or Telegram.",
+      intro:
+        "Write by email or Telegram. A few lines are enough for first contact.",
       channelsTitle: "Contact channels",
       channelAction: "Send a message",
       channelLabels: {
@@ -278,9 +283,9 @@ const en: Dictionary = {
       },
       beforeTitle: "Before you write",
       beforeBody:
-        "Sessions are online. Therapy itself is conducted in Persian (Farsi); this English page is for information and contact. A short first message is enough.",
+        "Sessions are held online and in Persian, whether you live in Iran or abroad. Therapy itself is conducted in Persian (Farsi); this English page is for information and contact. In a first message, your name, a preferred way to reply, and a few lines are enough. Email and Telegram are for first contact. The main conversation belongs in the sessions themselves.",
       beforeHints: {
-        online: "Online sessions",
+        online: "Online sessions · in Iran and abroad",
         language: "Therapy language: Persian",
         message: "A short first message is enough",
       },
@@ -295,11 +300,11 @@ const en: Dictionary = {
       meta: {
         title: "Insights | Mehrafarin Kolahdoozan",
         description:
-          "Short notes on starting online psychotherapy in Persian, analytical orientation, and the difference between consultation and ongoing analytical work.",
+          "Short notes on starting online psychotherapy in Persian, analytical orientation, and the difference between consultation and analytical work.",
       },
       title: "Insights",
       intro:
-        "A few short notes on orientation, how contact begins, and practical differences — without promising outcomes.",
+        "A few short notes for anyone who wants a clearer picture of starting and of the sessions before writing.",
       readMore: "Read more",
       backToBlog: "Back to insights",
       publishedLabel: "Published",

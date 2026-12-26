@@ -18,39 +18,39 @@ export const blogPosts: BlogPostRecord[] = [
     fa: {
       title: "شروع روان‌درمانی آنلاین به زبان فارسی",
       description:
-        "چگونه می‌توان گفت‌وگوی اولیه برای روان‌درمانی آنلاین به زبان فارسی را آغاز کرد؛ از پیام اول تا چارچوب جلسات.",
+        "چگونه می‌توان گفت‌وگوی اولیه برای روان‌درمانی آنلاین به زبان فارسی را آغاز کرد؛ از پیام اول تا چارچوب جلسات، داخل یا خارج از ایران.",
       excerpt:
-        "اگر به فکر شروع کار آنلاین هستید، معمولاً یک پیام کوتاه کافی است. در اینجا مسیر شروع، زبان جلسات، و آنچه پیش از تماس مفید است آمده است.",
+        "اگر به فکر شروع جلسات آنلاین هستید، معمولاً یک پیام کوتاه کافی است. این نوشتار شکل شروع و چارچوب جلسه را روشن می‌کند.",
       sections: [
         {
           paragraphs: [
-            "بسیاری از افراد پیش از نوشتن اولین پیام تردید می‌کنند: چه بگویند، از کجا شروع کنند، و آیا کار آنلاین «جدی» است یا نه. در کار مهرآفرین کلاهدوزان، جلسات به‌صورت آنلاین و به زبان فارسی برگزار می‌شوند. این نوشتار برای روشن‌کردن همین نقطهٔ شروع است؛ نه برای وعدهٔ نتیجه.",
+            "پیش از نوشتن اولین پیام، خیلی‌ها مردد می‌مانند که چه بگویند و از کجا شروع کنند. جلسات آنلاین و به زبان فارسی برگزار می‌شود؛ چه در ایران باشید چه خارج از ایران.",
           ],
         },
         {
           title: "پیام اول می‌تواند کوتاه باشد",
           paragraphs: [
-            "برای آغاز گفت‌وگو معمولاً چند خط کافی است: نام، راه ارتباطی ترجیحی، و یک اشارهٔ کوتاه به آنچه شما را به تماس رسانده. نیازی نیست در پیام اول شرح بالینی مفصل بنویسید. جزئیات دقیق‌تر، اگر مناسب باشد، در گفت‌وگوی بعدی شکل می‌گیرد.",
-            "راه‌های تماس عمومی، ایمیل و تلگرام است. جزئیات در صفحهٔ تماس آمده است.",
+            "برای شروع معمولاً چند خط کافی است: نام، راه ارتباطی ترجیحی، و یک اشارهٔ کوتاه به دلیلی که باعث نوشتن شده. شرح مفصل در همان پیام اول لازم نیست. اگر ادامه مناسب باشد، جزئیات در گفت‌وگوی بعدی پیش می‌آید.",
+            "راه‌های تماس، ایمیل و تلگرام است. جزئیات در صفحهٔ تماس آمده است.",
           ],
         },
         {
-          title: "چارچوب معمول جلسات",
+          title: "جلسات چه شکلی دارند",
           paragraphs: [
-            "پس از تماس اولیه، اگر ادامه ممکن باشد، کار به‌صورت جلسات آنلاین منظم پیش می‌رود. مدت معمول هر جلسه حدود چهل‌و‌پنج دقیقه است. تداوم و زمان نسبتاً ثابت به ایجاد فضای قابل‌اتکا کمک می‌کند؛ هرچند جزئیات عملی با توجه به شرایط هر نفر تنظیم می‌شود.",
-            "زبان جلسات فارسی است. نسخهٔ انگلیسی وب‌سایت برای اطلاع‌رسانی است و به‌معنای ارائهٔ درمان به زبان انگلیسی نیست.",
+            "پس از تماس اولیه، اگر ادامه مناسب باشد، جلسات منظم آنلاین شروع می‌شود. هر جلسه معمولاً حدود چهل‌و‌پنج دقیقه است.",
+            "زبان جلسات فارسی است. صفحه‌های انگلیسی سایت برای اطلاع‌رسانی است و درمان به زبان انگلیسی برگزار نمی‌شود. زندگی در ایران یا خارج از ایران این چارچوب را عوض نمی‌کند.",
           ],
         },
         {
-          title: "چه چیزی را وعده نمی‌دهیم",
+          title: "آنچه از پیش معلوم نیست",
           paragraphs: [
-            "روان‌درمانی مسیر واحد و تضمینی ندارد. این نوشتار برای جهت‌دهی عملی نوشته شده، نه برای قول بهبود سریع یا نتیجهٔ قطعی. اگر آمادگی دارید گفت‌وگو را شروع کنید، می‌توانید از صفحهٔ فرآیند با مسیر کلی آشنا شوید یا مستقیماً پیام بفرستید.",
+            "روان‌درمانی برای هر نفر مسیر یکسانی ندارد و نتیجه‌اش از قبل تضمین نمی‌شود. اگر آمادگی شروع گفت‌وگو هست، می‌توان مسیر کلی را در صفحهٔ فرآیند خواند یا مستقیم پیام فرستاد.",
           ],
         },
       ],
       cta: {
         template:
-          "مسیر شروع را در {{process}} ببینید، یا از {{contact}} پیام بفرستید.",
+          "{{process}} را ببینید، یا از {{contact}} پیام بفرستید.",
         labels: {
           process: "فرآیند",
           contact: "تماس",
@@ -60,33 +60,33 @@ export const blogPosts: BlogPostRecord[] = [
     en: {
       title: "Starting online psychotherapy in Persian",
       description:
-        "How a first message and early conversation can begin for online psychotherapy in Persian — without promising outcomes.",
+        "How a first message and early conversation can begin for online psychotherapy in Persian, from Iran or abroad.",
       excerpt:
-        "If you are considering online work, a short first message is usually enough. This note covers language, format, and how contact typically begins.",
+        "If you are considering online sessions, a short first message is usually enough. What follows is where to begin and what a session looks like.",
       sections: [
         {
           paragraphs: [
-            "Many people hesitate before writing a first message: what to say, where to begin, and whether online work can feel serious enough. In Mehrafarin Kolahdoozan’s practice, sessions are online and conducted in Persian. This article is meant to clarify that starting point — not to promise a result.",
+            "Before writing a first message, many people hesitate over what to say and where to begin. Sessions are held online and in Persian, whether you live in Iran or abroad.",
           ],
         },
         {
           title: "A short first message is enough",
           paragraphs: [
-            "A few lines are usually enough to begin: your name, a preferred way to reply, and a brief note about what brought you to write. You do not need to include a detailed clinical history in the first message. Fuller conversation can follow later, if it makes sense to continue.",
-            "Public contact channels are email and Telegram. Details are on the Contact page.",
+            "A few lines are usually enough to begin: your name, a preferred way to reply, and a brief note about what brought you to write. A detailed account is not needed in that first message. If continuing makes sense, more can follow in the next conversation.",
+            "Contact channels are email and Telegram. Details are on the Contact page.",
           ],
         },
         {
-          title: "The usual frame of sessions",
+          title: "What the sessions look like",
           paragraphs: [
-            "After an initial exchange, if continuing seems possible, work proceeds through regular online sessions. A typical session lasts about 45 minutes. Continuity and a relatively stable time help create a reliable space, though practical details are arranged case by case.",
-            "Therapy itself is conducted in Persian. The English pages of this site are for information and do not imply English-language therapy.",
+            "After first contact, if continuing is suitable, regular online sessions begin. A session usually lasts about 45 minutes.",
+            "Therapy is conducted in Persian. The English pages are for information, and therapy is not offered in English. Living in Iran or abroad does not change that frame.",
           ],
         },
         {
-          title: "What this is not promising",
+          title: "What cannot be known in advance",
           paragraphs: [
-            "Psychotherapy does not follow one guaranteed path. This note is practical orientation, not a promise of quick improvement or a fixed outcome. If you would like to begin a conversation, you can read the Process page or write via Contact.",
+            "Psychotherapy does not follow the same path for everyone, and an outcome cannot be guaranteed beforehand. If you are ready to begin a conversation, you can read the Process page or write directly.",
           ],
         },
       ],
@@ -112,39 +112,39 @@ export const blogPosts: BlogPostRecord[] = [
     fa: {
       title: "روان‌درمانی با رویکرد تحلیلی چیست؟",
       description:
-        "توضیحی آرام دربارهٔ جهت‌گیری تحلیلی در کار مهرآفرین کلاهدوزان؛ بدون تضمین نتیجه و بدون تبدیل رویکرد به محصول.",
+        "توضیحی روشن دربارهٔ رویکرد تحلیلی در جلسات روان‌درمانی.",
       excerpt:
-        "رویکرد تحلیلی اینجا یک برچسب تبلیغاتی نیست؛ چارچوبی برای شنیدن دقیق‌تر تجربه، رابطه، و آنچه در گفت‌وگو تکرار می‌شود.",
+        "رویکرد تحلیلی یعنی شنیدن دقیق‌تر تجربه، رابطه، و آنچه در گفت‌وگو تکرار می‌شود.",
       sections: [
         {
           paragraphs: [
-            "وقتی از «روان‌درمانی با رویکرد تحلیلی» سخن می‌گوییم، منظور یک بستهٔ درمانی با وعدهٔ مشخص نیست. در کار مهرآفرین کلاهدوزان، این عبارت به جهت‌گیری حرفه‌ای اشاره دارد: گوش‌دادن دقیق به تجربهٔ درونی، الگوهای تکرارشونده، و آنچه در رابطهٔ درمانی و در گفتار آشکار می‌شود.",
-            "در معرفی عمومی کار او، واژه‌هایی مانند رویکرد تحلیلی، روان‌پویشی، روانکاوانه و لاکانی به‌عنوان جهت‌گیری به‌کار می‌روند؛ نه به‌عنوان مدرک جداگانه یا تخصص تشخیص‌محور.",
+            "در روان‌درمانی با رویکرد تحلیلی، اصل کار گوش دادن است: به تجربهٔ درونی، به الگوهایی که تکرار می‌شوند، و به آنچه در گفتار و در رابطهٔ درمانی آشکار می‌شود.",
+            "واژه‌هایی مثل رویکرد تحلیلی، روان‌پویشی، روانکاوانه و لاکانی جهت این کار را نشان می‌دهند.",
           ],
         },
         {
-          title: "تمرکز این جهت‌گیری معمولاً کجاست؟",
+          title: "توجه معمولاً به کجا می‌رود",
           paragraphs: [
-            "در چنین فضایی، کار اغلب فراتر از توصیهٔ فوری برای «حل مسئله» می‌رود. ممکن است توجه به معنایی باشد که یک موقعیت برای فرد دارد، به تکرارهایی در روابط یا انتخاب‌ها، یا به آنچه گفتن یا نگفتن در جلسه آشکار می‌کند.",
-            "این به آن معنا نیست که هر جلسه دشوار یا مبهم است. فضای کار می‌تواند آرام و دقیق باشد؛ اما هدف آن ساده‌سازی تجربه به چند راهکار آماده نیست.",
+            "در این فضا، کار اغلب از توصیهٔ فوری فراتر می‌رود. ممکن است مهم شود یک موقعیت برای فرد چه معنایی دارد، چه چیزی در رابطه‌ها یا انتخاب‌ها تکرار می‌شود، یا گفتن و نگفتن در جلسه چه چیزی را نشان می‌دهد.",
+            "فضا می‌تواند آرام و دقیق باشد. تجربه با حوصله شنیده می‌شود و خیلی زود به چند توصیهٔ آماده تبدیل نمی‌شود.",
           ],
         },
         {
-          title: "برای چه کسانی ممکن است مرتبط باشد؟",
+          title: "برای چه کسانی ممکن است معنا داشته باشد",
           paragraphs: [
-            "او با بزرگسالان و زوج‌ها کار می‌کند. این اشاره به گروه مراجعان است، نه فهرست تشخیص یا لندینگ بیماری. اگر کسی به‌دنبال فهم عمیق‌تر تجربهٔ خود و رابطه باشد، جهت‌گیری تحلیلی ممکن است برایش معنادار به نظر برسد؛ تشخیص تناسب، در گفت‌وگوی واقعی روشن‌تر می‌شود.",
+            "جلسات برای بزرگسالان و زوج‌هاست؛ داخل ایران یا خارج از ایران. اگر کسی بخواهد تجربهٔ خود و رابطه‌اش را عمیق‌تر بفهمد، این رویکرد ممکن است برایش آشنا به نظر برسد. مناسب بودن آن در گفت‌وگوی واقعی روشن‌تر می‌شود.",
           ],
         },
         {
-          title: "مرزهای صادقانه",
+          title: "حد کار",
           paragraphs: [
-            "هیچ رویکردی برای همه مناسب نیست و هیچ نوشتاری جایگزین ارزیابی فردی نمی‌شود. همچنین هیچ تضمینی دربارهٔ نتیجه وجود ندارد. اگر می‌خواهید با این جهت‌گیری بیشتر آشنا شوید، صفحهٔ درباره و خدمات نقطهٔ شروع خوبی هستند.",
+            "هیچ رویکردی برای همه مناسب نیست و هیچ نوشتاری جای گفت‌وگوی فردی را نمی‌گیرد. نتیجه هم از پیش تضمین نمی‌شود. برای آشنایی بیشتر، صفحهٔ درباره و خدمات کافی است.",
           ],
         },
       ],
       cta: {
         template:
-          "برای آشنایی بیشتر صفحهٔ {{about}} را ببینید، یا فهرست {{services}} را مرور کنید.",
+          "برای آشنایی بیشتر {{about}} را ببینید، یا {{services}} را مرور کنید.",
         labels: {
           about: "درباره",
           services: "خدمات",
@@ -154,33 +154,33 @@ export const blogPosts: BlogPostRecord[] = [
     en: {
       title: "What does analytical psychotherapy mean here?",
       description:
-        "A calm explanation of analytical orientation in Mehrafarin Kolahdoozan’s work — without turning an approach into a product or promising outcomes.",
+        "A clear explanation of analytical orientation in the sessions.",
       excerpt:
-        "Analytical orientation here is not a marketing label. It names a way of listening closely to experience, relationship, and what repeats in speech.",
+        "Analytical orientation means listening more carefully to experience, relationship, and what repeats in conversation.",
       sections: [
         {
           paragraphs: [
-            "When this site speaks of “psychotherapy with an analytical orientation,” it is not describing a packaged treatment with a promised result. In Mehrafarin Kolahdoozan’s work, the phrase points to a professional orientation: careful attention to inner experience, recurring patterns, and what becomes visible in speech and in the therapeutic relationship.",
-            "Public wording may also use terms such as analytical, psychodynamic, psychoanalytic, and Lacanian as orientation labels — not as separate certificates or diagnosis-based specialties.",
+            "In psychotherapy with an analytical orientation, the main work is listening: to inner experience, to patterns that repeat, and to what becomes clear in speech and in the therapeutic relationship.",
+            "Words such as analytical, psychodynamic, psychoanalytic, and Lacanian show the direction of the work.",
           ],
         },
         {
-          title: "Where attention often goes",
+          title: "Where attention usually goes",
           paragraphs: [
-            "In this kind of space, the work often goes beyond immediate advice for “fixing the problem.” Attention may turn to what a situation means for someone, to repetitions in relationships or choices, or to what speaking — or not speaking — reveals in the session.",
-            "That does not mean every meeting must feel heavy or obscure. The atmosphere can be calm and precise. Still, the aim is not to reduce experience to a set of ready-made tips.",
+            "In this setting, the work often goes beyond immediate advice. What a situation means for someone may matter, or what repeats in relationships and choices, or what speaking and not speaking reveal in the session.",
+            "The atmosphere can be calm and precise. Experience is heard with care, without being turned too quickly into ready-made tips.",
           ],
         },
         {
-          title: "Who this may be relevant for",
+          title: "Who this may speak to",
           paragraphs: [
-            "She works with adults and couples. That names client groups, not a menu of diagnoses. Someone looking for a deeper understanding of their experience and relationships may find an analytical orientation meaningful; whether it fits becomes clearer in an actual conversation.",
+            "Sessions are for adults and couples, in Iran and abroad. Someone who wants to understand their experience and relationships more carefully may find this orientation familiar. Whether it fits becomes clearer in an actual conversation.",
           ],
         },
         {
-          title: "Honest limits",
+          title: "The limit of the work",
           paragraphs: [
-            "No approach suits everyone, and no article replaces individual consideration. There is also no guarantee of outcome. If you want to learn more about this orientation, the About and Services pages are a good place to continue.",
+            "No approach suits everyone, and no article replaces an individual conversation. An outcome is not guaranteed in advance. The About and Services pages are enough for a next step.",
           ],
         },
       ],
@@ -199,45 +199,44 @@ export const blogPosts: BlogPostRecord[] = [
     image: {
       src: "/images/Blogs/Consultation.webp",
       alt: {
-        fa: "تصویری برای تفاوت مشاورهٔ کوتاه و کار تحلیلی ادامه‌دار",
-        en: "A visual for consultation versus ongoing analytical work",
+        fa: "تصویری برای تفاوت مشاوره و کار تحلیلی",
+        en: "A visual for consultation and analytical work",
       },
     },
     fa: {
-      title: "تفاوت مشاورهٔ کوتاه و کار تحلیلی ادامه‌دار",
+      title: "تفاوت مشاوره روان‌شناختی و کار تحلیلی",
       description:
-        "توضیح تفاوت میان مشاورهٔ روان‌شناختی و روان‌درمانی با رویکرد تحلیلی در این سایت؛ برای انتخاب واقع‌بینانه‌تر مسیر تماس.",
+        "توضیح تفاوت میان مشاورهٔ روان‌شناختی و روان‌درمانی با رویکرد تحلیلی؛ برای انتخاب واقع‌بینانه‌تر مسیر تماس.",
       excerpt:
-        "هر دو در فهرست خدمات آمده‌اند، اما ریتم و انتظارشان یکی نیست. این نوشتار کمک می‌کند پیش از پیام، تصویر روشن‌تری داشته باشید.",
+        "مشاوره و کار تحلیلی شبیه‌اند، اما شکل گفت‌وگو و انتظار از آن یکی نیست.",
       sections: [
         {
           paragraphs: [
-            "در صفحهٔ خدمات، هم «مشاورهٔ روان‌شناختی» آمده و هم «روان‌درمانی با رویکرد تحلیلی». این دو برچسب برای بسیاری از افراد شبیه هم به‌نظر می‌رسند؛ در عمل اما انتظار از زمان، عمق، و شکل گفت‌وگو می‌تواند متفاوت باشد. هدف این نوشتار جداکردن آن‌ها با لحن تبلیغاتی نیست؛ روشن‌کردن تفاوت برای انتخاب آگاهانه‌تر است.",
+            "مشاورهٔ روان‌شناختی و روان‌درمانی با رویکرد تحلیلی برای خیلی‌ها شبیه هم به نظر می‌رسند. فرقشان بیشتر در شکل گفت‌وگو و در چیزی است که از جلسه انتظار می‌رود.",
           ],
         },
         {
           title: "مشاورهٔ روان‌شناختی",
           paragraphs: [
-            "مشاوره اغلب جایی است برای روشن‌کردن یک موقعیت مشخص، پرسیدن سؤال‌های عملی، یا گرفتن جهت در یک مقطع. ممکن است کوتاه‌تر بماند یا بر یک مسئلهٔ جاری متمرکز باشد. این به‌معنای سطحی‌بودن نیست؛ بلکه ریتم و هدف گفت‌وگو معمولاً نزدیک‌تر به روشن‌سازی و تصمیم‌گیری در همان دوره است.",
+            "مشاوره معمولاً برای روشن کردن یک موقعیت مشخص است: پرسیدن سؤال‌های عملی، یا پیدا کردن جهت در یک مقطع. گفت‌وگو روی همان وضعیت فعلی می‌ماند و کمک می‌کند تصویر اولیه‌ای شکل بگیرد.",
           ],
         },
         {
-          title: "کار تحلیلی ادامه‌دار",
+          title: "کار تحلیلی",
           paragraphs: [
-            "روان‌درمانی با رویکرد تحلیلی معمولاً به تداوم بیشتری متکی است. اینجا فرصت بیشتری برای دنبال‌کردن الگوها، رابطه، و معناهایی هست که به‌سرعت در یک یا دو گفت‌وگو جمع نمی‌شوند. فرد ممکن است با سوالی مشخص بیاید، اما کار می‌تواند به‌تدریج لایه‌های عمیق‌تری از تجربه را دربر بگیرد — بدون اینکه از پیش قول نتیجه داده شود.",
+            "روان‌درمانی با رویکرد تحلیلی فرصت بیشتری برای ماندن کنار تجربه می‌گذارد. اینجا می‌توان الگوها، رابطه، و معناهایی را دنبال کرد که در نگاه اول جمع نمی‌شوند. ممکن است فرد با یک سؤال مشخص بیاید، و کار کم‌کم لایه‌های بیشتری از تجربه را دربر بگیرد. نتیجه از پیش معلوم نیست.",
           ],
         },
         {
-          title: "چطور انتخاب کنید؟",
+          title: "از کجا شروع کنید",
           paragraphs: [
-            "لازم نیست پیش از تماس، نام دقیق مسیر را قطعی کنید. بسیاری از گفت‌وگوها با یک پیام کوتاه آغاز می‌شوند و تناسب مسیر در ادامه روشن‌تر می‌شود. اگر هنوز مردد هستید، خواندن صفحهٔ خدمات و سپس نوشتن چند خط در صفحهٔ تماس کافی است.",
-            "نکتهٔ مهم: این تفاوت‌ها راهنمای کلی‌اند، نه مرزهای سخت بالینی و نه وعدهٔ درمان.",
+            "لازم نیست پیش از تماس، نام دقیق مسیر را انتخاب کنید. خیلی از گفت‌وگوها با یک پیام کوتاه شروع می‌شوند و تناسب مسیر بعداً روشن‌تر می‌شود. اگر هنوز مردد هستید، صفحهٔ خدمات را بخوانید و چند خط در صفحهٔ تماس بنویسید. جلسات آنلاین و به زبان فارسی است؛ چه در ایران باشید چه خارج از ایران.",
           ],
         },
       ],
       cta: {
         template:
-          "فهرست خدمات را در {{services}} ببینید، یا از {{contact}} پیام بفرستید.",
+          "{{services}} را ببینید، یا از {{contact}} پیام بفرستید.",
         labels: {
           services: "خدمات",
           contact: "تماس",
@@ -245,34 +244,33 @@ export const blogPosts: BlogPostRecord[] = [
       },
     },
     en: {
-      title: "Consultation and ongoing analytical work",
+      title: "Consultation and analytical work",
       description:
-        "How psychological consultation and analytical psychotherapy differ on this site — to help you choose a realistic next step.",
+        "How psychological consultation and analytical psychotherapy differ, for a more realistic next step.",
       excerpt:
-        "Both appear in the services list, but their tempo and expectations are not the same. This note helps clarify the difference before you write.",
+        "Consultation and analytical work can sound similar, but the shape of the conversation and what is expected of it are not the same.",
       sections: [
         {
           paragraphs: [
-            "The Services page names both “psychological consultation” and “analytical psychotherapy.” For many people the two sound alike; in practice, expectations around time, depth, and the shape of the conversation can differ. This article is not a sales comparison. It is meant to make the distinction clearer so a first message can be more grounded.",
+            "Psychological consultation and analytical psychotherapy sound alike to many people. The difference is mostly in the shape of the conversation and in what is expected from it.",
           ],
         },
         {
           title: "Psychological consultation",
           paragraphs: [
-            "Consultation is often a place to clarify a specific situation, ask practical questions, or find orientation at a particular moment. It may remain shorter, or stay close to a current issue. That does not make it shallow; it usually means the tempo is nearer to clarification and decision-making within that period.",
+            "Consultation is usually for clarifying a specific situation: asking practical questions, or finding a direction at a particular moment. The conversation stays close to the present situation and helps an initial picture take shape.",
           ],
         },
         {
-          title: "Ongoing analytical work",
+          title: "Analytical work",
           paragraphs: [
-            "Psychotherapy with an analytical orientation usually depends on more continuity. There is more room to follow patterns, relationship, and meanings that do not gather neatly in one or two conversations. Someone may arrive with a clear question, yet the work can gradually open deeper layers of experience — without promising an outcome in advance.",
+            "Psychotherapy with an analytical orientation leaves more room to stay with experience. There is time to follow patterns, relationship, and meanings that do not gather at first glance. Someone may arrive with a clear question, and the work can gradually take in more of the experience. An outcome is not known in advance.",
           ],
         },
         {
-          title: "How to choose",
+          title: "Where to begin",
           paragraphs: [
-            "You do not need to decide the exact path before writing. Many conversations begin with a short message, and fit becomes clearer over time. If you are still unsure, reading the Services page and then sending a few lines via Contact is enough.",
-            "Important: these differences are general orientation, not rigid clinical borders and not a treatment promise.",
+            "You do not need to choose the exact path before writing. Many conversations begin with a short message, and the fit becomes clearer later. If you are still unsure, read the Services page and write a few lines via Contact. Sessions are online and in Persian, whether you live in Iran or abroad.",
           ],
         },
       ],

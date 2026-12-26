@@ -1,12 +1,13 @@
 import type { MetadataRoute } from "next";
 import { locales } from "@/lib/i18n/config";
 import { blogPostSlugs } from "@/content/blog";
-
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:2580";
+import { getSiteUrl } from "@/lib/site-url";
 
 const paths = ["", "/about", "/services", "/process", "/contact", "/blog"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const siteUrl = getSiteUrl();
+
   const pageEntries = locales.flatMap((locale) =>
     paths.map((path) => ({
       url: `${siteUrl}/${locale}${path}`,

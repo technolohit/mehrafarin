@@ -10,6 +10,7 @@ import {
 } from "next/font/google";
 import { getDirection, isLocale, locales, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
+import { getSiteUrl } from "@/lib/site-url";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SmoothScrollProvider } from "@/components/motion/SmoothScrollProvider";
@@ -55,7 +56,7 @@ type LocaleLayoutProps = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:2580"),
+  metadataBase: new URL(getSiteUrl()),
 };
 
 export function generateStaticParams() {

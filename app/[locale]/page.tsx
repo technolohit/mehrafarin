@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isLocale, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
-import { buildPageMetadata, personJsonLd } from "@/lib/metadata/seo";
+import { buildPageMetadata, personJsonLd, serializeJsonLd } from "@/lib/metadata/seo";
 import { HomePage } from "@/components/sections/HomePage";
 
 type PageProps = {
@@ -32,7 +32,7 @@ export default async function LocaleHomePage({ params }: PageProps) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(personJsonLd(locale)),
+          __html: serializeJsonLd(personJsonLd(locale)),
         }}
       />
       <HomePage locale={locale} dictionary={dictionary} />
